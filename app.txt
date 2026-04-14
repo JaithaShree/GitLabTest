@@ -1,7 +1,0 @@
-Initial version of the application
-Version 1.1 update
-<<<<<<< HEAD
-Main branch update
-=======
-Feature UI branch update
->>>>>>> feature-ui
